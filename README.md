@@ -3,7 +3,7 @@
 <div align="center">
 <h3>텍스트·음성·사진·링크를 레시피와 조리 흐름으로 연결하는 Android 앱.</h3>
 <p>Kotlin · Jetpack Compose · Room · OpenAI API</p>
-<p><a href="https://app.notion.com/p/3b7694a2940281ebba01d45143ddacb9">프로젝트 스토리 ↗</a> · <a href="https://github.com/LibrumLego">개발자 포트폴리오 ↗</a></p>
+<p><a href="https://github.com/LibrumLego">개발자 포트폴리오 ↗</a></p>
 </div>
 
 ---
